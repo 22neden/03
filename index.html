@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demchuk Denys | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">DD<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#projects">Проекти</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Привіт, я <span>Денис Демчук</span></h1>
+            <p>Студент 2-го курсу НУВГП | Майбутній Software Engineer</p>
+            <a href="#projects" class="btn">Переглянути роботи</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="section">
+            <h2>Про мене</h2>
+            <p>Навчаюся в Національному університеті водного господарства та природокористування (НУВГП) у місті Рівне. Захоплююся розробкою на JS, HTML та CSS, та створенням сучасних веб-інтерфейсів.</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Мої проекти</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Resume</h3>
+                    <p>Мій перший проект — адаптивне резюме на HTML/CSS.</p>
+                    <a href="https://github.com/22neden/02" target="_blank">GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio</h3>
+                    <p>Мій другий проект — персональний портфоліо на HTML/CSS та JavaScript.</p>
+                </div>
+                <div class="project-card">
+                    <h3>JavaScript Scripts</h3>
+                    <p>Різноманітні скрипти для автоматизації та роботи з даними.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Зв'язатися зі мною</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="vash@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Повідомлення</label>
+                    <textarea id="message" rows="5" placeholder="Напишіть щось..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Demchuk Denys. Зроблено в Рівному.</p>
+    </footer>
+</body>
+</html>
